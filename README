@@ -1,0 +1,84 @@
+# 🤖 College FAQ Chatbot
+
+A simple and interactive **FAQ Chatbot** developed as part of my **Artificial Intelligence Internship at CodeAlpha**.
+
+The chatbot uses **Natural Language Processing (NLP)** techniques to understand user questions and find the most relevant FAQ using **TF-IDF vectorization and Cosine Similarity**.
+
+## ✨ Features
+
+* 💬 Interactive chatbot interface
+* 📚 FAQ-based question answering
+* 🧹 Text preprocessing and cleaning
+* 🧠 TF-IDF-based text vectorization
+* 🔍 Cosine similarity for matching user questions
+* 🤖 Displays the most relevant answer
+* 🌐 Built with Streamlit
+
+## 🛠️ Technologies Used
+
+* Python
+* Streamlit
+* Scikit-learn
+* NLTK
+* JSON
+
+## 📂 Project Structure
+
+```text
+Task2_FAQ_Chatbot/
+│
+├── app.py
+├── faqs.json
+├── requirements.txt
+└── README.md
+```
+
+## ⚙️ How It Works
+
+1. FAQ questions and answers are stored in a JSON file.
+2. User enters a question through the chatbot interface.
+3. The input text is cleaned and preprocessed.
+4. FAQ questions are converted into TF-IDF vectors.
+5. Cosine similarity compares the user's question with the stored FAQs.
+6. The chatbot identifies the closest matching FAQ.
+7. The corresponding answer is displayed to the user.
+
+## 🚀 Installation
+
+Install the required libraries:
+
+```bash
+pip install -r requirements.txt
+```
+
+## ▶️ Run the Application
+
+Start the Streamlit application using:
+
+```bash
+streamlit run app.py
+```
+
+The chatbot will open in your web browser.
+
+## 🧪 Example
+
+**User:**
+`How can I apply scholarship?`
+
+**Chatbot:**
+`Students can apply for available scholarships by checking the eligibility requirements and submitting the required application.`
+
+## 🎯 Internship Task
+
+**CodeAlpha — Artificial Intelligence Internship**
+
+**Task 2: Chatbot for FAQs**
+
+This project demonstrates the use of NLP preprocessing, text similarity, and an interactive chatbot interface to provide answers to frequently asked questions.
+
+## 👩‍💻 Author
+
+**Salimabe**
+
+Artificial Intelligence & Data Science Student
